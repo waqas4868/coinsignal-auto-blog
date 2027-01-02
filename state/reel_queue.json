@@ -2038,5 +2038,15 @@
     "facebook_video_id": "",
     "updated_at": "2027-01-01T23:54:41+00:00",
     "error_reason": "400 Client Error: Bad Request for url: https://oauth2.googleapis.com/token"
+  },
+  {
+    "reel_job_id": "REEL-2027-01-02-NEWS-850b5d78",
+    "article_source_id": "",
+    "content_type": "news",
+    "created_at": "2027-01-02T18:26:52+00:00",
+    "state": "failed",
+    "facebook_video_id": "",
+    "updated_at": "2027-01-02T18:26:52+00:00",
+    "error_reason": "400 Client Error: Bad Request for url: https://oauth2.googleapis.com/token"
   }
 ]
